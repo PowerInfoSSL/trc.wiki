@@ -8,6 +8,7 @@ HI
 
 This is an application/Script for Trace a Network Object ! Enjoy it.
 
+Sample Usage: trc.py [IP Address]
 
 Sample Output:
 
